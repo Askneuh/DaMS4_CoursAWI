@@ -1,0 +1,40 @@
+
+@if (student()) {
+    <div class="content">
+        @let st = student()!;
+        <mat-card (click)="toggleDisplayUpdateForm()">
+            <mat-card-header>
+                <div style="text-align:center;">
+                    <mat-card-title>{{st.name}} {{st.firstname}}</mat-card-title>
+                </div>
+                </mat-card-header>
+            <mat-divider></mat-divider>
+            <div class="content-card">
+            <mat-card-content>
+                <div class="cardcontent">
+                @if (st.subscribed.getFullYear() < 2023) {
+                    <p class="glow">🙆‍♂️ Alumni</p>
+                }
+                @if (st.subscribed.getFullYear() == 2023 || st.subscribed.getFullYear() == 2024) {
+                    <p class="glow">🧑‍🎓 Etudiant</p>
+                }
+                @if (st.subscribed.getFullYear() >= 2025) {
+                    <p class="glow">🕰️ Nouvel Inscrit</p>
+                }
+                <p>Inscrit le : {{st.subscribed | date:'longDate'}} </p>
+                <p>Tarif : {{st.price | currency:'EUR'}}</p>
+                <p>Promo : {{st.program}} {{st.programYear}}</p>
+                <a [routerLink]="['/students', st.id]">Voir détail</a>
+                </div>
+                @if (visible()) {
+                    <app-card-form [student]="student()"></app-card-form >
+                    
+                }
+                <button (click)="remove(st.id!)" class="removeButton">Supprimer</button>
+            </mat-card-content>
+            </div>
+            <mat-card-footer>
+            </mat-card-footer>
+        </mat-card>
+    </div>
+}

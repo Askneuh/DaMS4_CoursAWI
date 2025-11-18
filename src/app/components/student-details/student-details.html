@@ -1,0 +1,9 @@
+@if (student) {
+    @let st = student!;
+    <p>ID étudiant : {{ this.id }}</p>
+    <p>Prénom de l'étudiant : {{st.firstname}}</p>
+    <p>Nom de l'étudiant : {{st.name}}</p>
+    <p>Spécialité de l'étudiant : {{st.program}}</p>
+    <p>Année de l'étudiant : {{st.programYear}}</p>
+    <p>Date d'inscription de l'étudiant : {{st.subscribed}}</p>
+}

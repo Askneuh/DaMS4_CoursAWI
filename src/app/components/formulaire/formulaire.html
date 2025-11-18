@@ -1,0 +1,53 @@
+<div>
+    
+    <form  [formGroup]="formulaire" (ngSubmit)='addStudent($event)' class="form">
+        <mat-form-field>
+        <mat-label>
+            Nom
+        </mat-label>
+            <input matInput formControlName="name" type="text" placeholder="Nom" required>
+        </mat-form-field>
+
+        <mat-form-field>
+        <mat-label>
+            Prenom
+        </mat-label>
+        <input matInput formControlName="firstname" type="text" placeholder="Prenom" required>
+        </mat-form-field>
+
+        <mat-form-field>
+        <mat-label>
+            Filiere
+        </mat-label>
+            <input matInput formControlName="program" type="text" placeholder="Filiere" required> 
+        </mat-form-field>
+
+
+        <mat-form-field>
+        <mat-label>
+            Annee
+        </mat-label>
+        <input matInput formControlName="programYear" type="number" placeholder="Annee" required> 
+        </mat-form-field>
+
+
+        <mat-form-field>
+        <mat-label>
+            Date d'inscription
+        </mat-label>
+            <input matInput formControlName="subscribed" type="date" placeholder="paye" required>
+        </mat-form-field>
+
+        <mat-form-field>
+        <mat-label>
+            Coût d'inscription
+        </mat-label>
+        <input matInput formControlName="price" type="number" placeholder="price" required>
+        </mat-form-field>
+
+        @if (this.formulaire.valid) {
+            <input type="submit" [hidden]="displaySubmit">
+        }
+        
+    </form>
+</div>

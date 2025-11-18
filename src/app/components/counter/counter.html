@@ -1,0 +1,14 @@
+@if (count() > 0) {
+    <p>👍counter: {{count()}}</p>
+}
+@if (count() < 0) {
+    <p>👎counter: {{count()}}</p>
+}
+@if (count() == 0) {
+    <p>🤏counter: {{count()}}</p>
+}
+<button (click)="increment5()" class="plusButton">+5</button>
+<button (click)="increment()" class="plusButton">+1</button>
+<button (click)="reset()" class="resetButton">Reset</button>
+<button (click)="decrement()" class="minusButton">-1</button>
+<button (click)="changeUsername()">Change Username</button>

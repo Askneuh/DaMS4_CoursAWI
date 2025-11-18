@@ -1,0 +1,19 @@
+button {
+    text-decoration: wavy;
+    background-color: rgb(23, 197, 61);
+    border-radius: 8px;
+    border-color: black;
+}
+.button:hover {
+    background-color: darkgray;
+}
+.plusButton {
+    background-color: chartreuse;
+}
+.minusButton{
+    background-color: red;
+}
+.resetButton {
+    background-color: black;
+    color: aliceblue;
+}

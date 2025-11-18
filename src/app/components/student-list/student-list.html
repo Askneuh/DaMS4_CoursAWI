@@ -1,0 +1,21 @@
+<div class="container">
+    @for (s of this.svc.studentList(); track s.id) {
+        <app-student-card
+        [student] = s
+        (onDelete)="removeStudent($event)"
+        />
+        
+ 
+    }
+</div>
+<div class="Adding">
+    <button class="addButton" (click)="toggleDisplay()">Display Form</button>
+    @if (formIsShowed) {
+        <app-formulaire></app-formulaire>
+    }
+</div>
+
+
+
+
+

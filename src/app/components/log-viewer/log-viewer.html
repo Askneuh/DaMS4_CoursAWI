@@ -1,0 +1,6 @@
+<p>Logs :</p>
+@for (s of this.svc.entries(); track s.id) {
+    <p>Message : {{s.message}}</p>
+    <p>Origin : {{s.scope}}</p>
+}
+<button (click)="delete()">Reset</button>

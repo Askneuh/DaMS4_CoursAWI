@@ -1,0 +1,51 @@
+mat-card{
+    max-width: fit-content;
+    >*>* {
+        margin: .0em 2em;
+        padding: 2px;
+    }
+    background-color: rgb(255, 255, 255);
+    border: solid black;
+    margin-left: 10px;
+    margin-top: 20px;
+    border-radius: 8px; 
+}
+
+
+
+
+mat-card-content {
+    color: rgb(180, 17, 17)
+}
+
+
+.content > mat-card {
+  width: 400px;
+}
+
+
+
+.removeButton {
+    position: relative;
+    left: 25%;
+    border-radius: 8px;
+    background-color: rgb(246, 90, 66);
+    font: Arial 14px
+}
+
+.glow{
+      font-family: Sans-serif;
+      color: rgb(255, 255, 255);
+      text-shadow:
+                  1px 1px 0px gold,
+                  -3px -0 25px red,
+                  3px 0px 3px rgb(255, 255, 255),
+                  0px 0px 15px rgb(255, 255, 255),
+                  0 0 40px orangered,
+                  0 0 40px orangered,
+                  0 0 60px orangered,
+                  0 0 80px orangered,
+                  0 0 80px orangered,
+                  0 0 100px orangered,
+                  0 0 150px orangered;
+       }

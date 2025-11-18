@@ -1,0 +1,10 @@
+<app-post-form-component (post)="store.add($event)"></app-post-form-component>
+
+@if (store.posts(); as p) {
+    @for (po of store.posts(); track po.id) {
+        <pre>{{ po | json }}</pre>
+    }
+} @else {
+ <p>Chargement...</p>
+}
+
